@@ -15,14 +15,14 @@ IDRsolutions' FormVu Microservice Example is an open source project that allows 
 
 ### Trial Version: ###
 
-If you do not have a full verison of FormVu you can get the trial version from [here](https://www.idrsolutions.com/formvu/trial-download/).
+If you do not have a full verison of FormVu you can get the trial version from [here](https://www.idrsolutions.com/formvu/your-trial).
 
 ### Build: ###
 
 Clone a copy of the formvu-microservice-example git repo:
 
 ```
-git clone git://github.com/idrsolutions/formvu-microservice-example
+git clone git@github.com:idrsolutions/formvu-microservice-example.git
 ```
 
 Add the FormVu jar to the project by copying it into the /lib directory. Make sure that it is named "formvu.jar"
